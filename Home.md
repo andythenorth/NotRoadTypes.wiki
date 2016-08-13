@@ -19,8 +19,8 @@ Essential
 * converting between subtypes
     + a convert tool is needed, similar to rail conversion
     + this will need to consider ownership carefully
-        ▪ too restrictive = can’t overbuild current subtype in towns
-        ▪ too permissive = deliberate or accidental breaking of existing routes by overbuilding current subtype
+        - too restrictive = can’t overbuild current subtype in towns
+        - too permissive = deliberate or accidental breaking of existing routes by overbuilding current subtype
 * drive-in stops:
     + behaviour of articulated vehicles and trams unchanged, can’t use drive-in stops
     + catenary needs to be provided for StreetType drive-in stops
