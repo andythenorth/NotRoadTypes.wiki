@@ -7,7 +7,7 @@ Essential
 * construction tools for StreetType and TramType are independent
 * adding/removing/converting StreetType on a tile does not affect TramType for tile and vice-versa
 * subtypes
-    + up to 15 StreetType subtypes and 15 TramType subtypes (implementation detail: uses 4 bits each, uses 8 bits free in m8)
+    + up to 15 StreetType subtypes and 15 TramType subtypes (implementation detail: uses 4 bits each, uses 8 bits free in m4)
 * drawing
     + (lowest) Ground -> StreetType -> TramType -> Sidewalks + Decoration -> StreetTypeCatenary -> TramTypeCatenary (highest)
     + drawing of rail crossings may or may not be fixed (road tile is enforced for tram crossings currently, this looked non-trivial to fix when I tried)
